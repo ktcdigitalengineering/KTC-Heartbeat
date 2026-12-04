@@ -67,7 +67,7 @@ PROJECTS = [
 
         "exports": {
             "issues": True,
-            "data_connector": True
+            "data_connector": False
             
         },
 
@@ -177,7 +177,7 @@ PROJECTS = [
 
         "exports": {
             "issues": True,
-            "data_connector": True
+            "data_connector": False
             
         },
 
@@ -229,7 +229,7 @@ PROJECTS = [
 
         "exports": {
             "issues": True,
-            "data_connector": True
+            "data_connector": False
             
         },
 
