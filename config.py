@@ -58,7 +58,7 @@ PROJECTS = [
             "submittals": "urn:adsk.wipprod:fs.folder:co.Uc-PpOdFTPiHFA2E9hYGFg",
             "issues": "urn:adsk.wipprod:fs.folder:co.Uc-PpOdFTPiHFA2E9hYGFg",
             "rfis": "urn:adsk.wipprod:fs.folder:co.Uc-PpOdFTPiHFA2E9hYGFg",
-            "data_connector": "urn:adsk.wipprod:fs.folder:co.Uc-PpOdFTPiHFA2E9hYGFg"
+            "data_connector": "urn:adsk.wipprod:fs.folder:co.CR211_ISSUE_FOLDER_ID"
         }
     },
     {
@@ -107,7 +107,7 @@ PROJECTS = [
             "submittals": "urn:adsk.wipprod:fs.folder:co.-HDX43SdQVun_rfTQqni_g",
             "issues": "urn:adsk.wipprod:fs.folder:co.CR211_ISSUE_FOLDER_ID",
             "rfis": "urn:adsk.wipprod:fs.folder:co.-HDX43SdQVun_rfTQqni_g",
-            "data_connector": "urn:adsk.wipprod:fs.folder:co.-HDX43SdQVun_rfTQqni_g"
+            "data_connector": "urn:adsk.wipprod:fs.folder:co.CR211_ISSUE_FOLDER_ID"
         }
     },
     {
@@ -135,7 +135,7 @@ PROJECTS = [
             "submittals": "urn:adsk.wipprod:fs.folder:co.NsIZvnCCQIKKMvVlVsRn2A",
             "issues": "urn:adsk.wipprod:fs.folder:co.CR211_ISSUE_FOLDER_ID",
             "rfis": "urn:adsk.wipprod:fs.folder:co.NsIZvnCCQIKKMvVlVsRn2A",
-            "data_connector": "urn:adsk.wipprod:fs.folder:co.NsIZvnCCQIKKMvVlVsRn2A"
+            "data_connector": "urn:adsk.wipprod:fs.folder:co.CR211_ISSUE_FOLDER_ID"
         }
     },
     {
@@ -167,7 +167,7 @@ PROJECTS = [
             "submittal_revisions": "urn:adsk.wipprod:fs.folder:co.i3rDbtuPSRir3RoJx6E0vg",
             "issues": "urn:adsk.wipprod:fs.folder:co.i3rDbtuPSRir3RoJx6E0vg",
             "rfis": "urn:adsk.wipprod:fs.folder:co.i3rDbtuPSRir3RoJx6E0vg",
-            "data_connector": "urn:adsk.wipprod:fs.folder:co.i3rDbtuPSRir3RoJx6E0vg"
+            "data_connector": "urn:adsk.wipprod:fs.folder:co.CR211_ISSUE_FOLDER_ID"
             
         }
     },
@@ -219,7 +219,7 @@ PROJECTS = [
             "submittals": "urn:adsk.wipprod:fs.folder:co.8p7JXnHjQqu8xIuBLrHSVQ",
             "issues": "urn:adsk.wipprod:fs.folder:co.8p7JXnHjQqu8xIuBLrHSVQ",
             "rfis": "urn:adsk.wipprod:fs.folder:co.8p7JXnHjQqu8xIuBLrHSVQ",
-            "data_connector": "urn:adsk.wipprod:fs.folder:co.8p7JXnHjQqu8xIuBLrHSVQ",
+            "data_connector": "urn:adsk.wipprod:fs.folder:co.CR211_ISSUE_FOLDER_ID",
             "reviews":"urn:adsk.wipprod:fs.folder:co.8p7JXnHjQqu8xIuBLrHSVQ"
         }
     },
@@ -256,15 +256,15 @@ PROJECTS = [
         },
 
         "output_files": {
-            "assets":"output/LWD_assets.csv,"
-            "issues": "output/LWD_issues.csv",
+            "assets":"output/LWD_assets.csv",
+            "issues":"output/LWD_issues.csv",
             "data_connector": "output/DataConnector/LWD"
         },
 
         "target_folders": {
             "assets":"urn:adsk.wipprod:fs.folder:co.0dWYqFKLTZSVKXVYq1iQHw",
             "issues": "urn:adsk.wipprod:fs.folder:co.2cJLLIS7QfGaSdapJJ12-Q",
-            "data_connector": "urn:adsk.wipprod:fs.folder:co.2cJLLIS7QfGaSdapJJ12-Q"
+            "data_connector": "urn:adsk.wipprod:fs.folder:co.CR211_ISSUE_FOLDER_ID"
             
         }
     },

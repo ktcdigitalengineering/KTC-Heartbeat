@@ -18,3 +18,8 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
+
+
+run_all.py
+file_uploads.py
+CLAUDE.md
