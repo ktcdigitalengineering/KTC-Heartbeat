@@ -178,7 +178,6 @@ PROJECTS = [
         "exports": {
             "issues": True,
             "data_connector": False
-            
         },
 
         "output_files": {
