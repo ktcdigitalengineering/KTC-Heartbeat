@@ -61,4 +61,12 @@ def export_assets(project, access_token):
         access_token
     )
 
+    # write_log("Uploading CSV to Sharepoint...")
+
+    # upload_csv_to_sharepoint(
+    #     project_id,
+    #     target_folder_id,
+    #     output_file
+    # )
+
     write_log(f"===== Asset Export Completed : {project_name} =====")
