@@ -1,5 +1,3 @@
-# Autodesk Construction Cloud (ACC) Data Connector
-
 ## 1. Project Overview
 
 This project is a Python-based data extraction and integration tool that retrieves construction project data from **Autodesk Construction Cloud (ACC)** using **Autodesk Platform Services (APS) REST APIs**.
@@ -807,8 +805,5 @@ Future development should prioritize:
 
 **The main principle when maintaining this application is to preserve the existing extraction pipeline while keeping new functionality modular, reusable and consistent with the established architecture.**
 
-## 22. Issues
-
-
-## 23. Developer Logs
+## 22. Developer Logs
 4/12/2026 - Enable dataconnectors for BD202, SGHP2A, HDBTGP5A, CR206, CR211, LWD and assets for LWD, scheduled dataconnectors to run on the 1st of the month
